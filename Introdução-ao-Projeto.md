@@ -3,22 +3,12 @@
 O projeto consiste na elaboração de site de informação sobre animais. O site possui a seguinte estrutura:
 
 * _Header_ com a logo do site na região à esquerda e um menu com três ações(não-funcionais): sobre, animais, contato. 
-
-![Cabeçalho do site][header]
-
 * _Sidenav_ como menu de interação lateral com os itens clicáveis(não-funcional).
-
-![Menu lateral esquerdo][sidenav]
-
 * _Content_ onde estará disposto o conteúdo do site
-
-![Conteúdo do site][content]
-
 * _Aside_ onde ficarão dispostas imagens como exemplo de propagandas
-
-![Propagandas no lado direito][aside]
-
 * _Footer_ com informações secundárias ou de direitos
+
+![Site completo][wildbeast-image]
 
 ![Rodapé do site][footer]
 
@@ -44,10 +34,7 @@ E para o esquema de fontes, adotou-se a fonte _Vollkorn_, disposta no [_Google F
 [fonts]: https://fonts.google.com/
 [colors]: https://color.adobe.com/pt/Le-Scone-color-theme-14589158
 [adobe-color]: https://color.adobe.com/pt/explore
-[header]: https://raw.githubusercontent.com/werlesson/wildbeast/master/img/wiki/header.jpg
-[aside]: https://raw.githubusercontent.com/werlesson/wildbeast/master/img/wiki/aside.jpg
-[content]: https://raw.githubusercontent.com/werlesson/wildbeast/master/img/wiki/content.jpg
+[wildbeast-image]: https://raw.githubusercontent.com/werlesson/wildbeast/master/img/wiki/screen-project.jpg
 [footer]: https://raw.githubusercontent.com/werlesson/wildbeast/master/img/wiki/footer.jpg
-[sidenav]: https://raw.githubusercontent.com/werlesson/wildbeast/master/img/wiki/sidenav.jpg
 [colors-image]: https://raw.githubusercontent.com/werlesson/le-scone/master/img/wiki/colors.png
 [font-image-01]: https://raw.githubusercontent.com/werlesson/wildbeast/master/img/wiki/font-1.jpg
