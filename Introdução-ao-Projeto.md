@@ -37,10 +37,9 @@ A paleta de cores está exposta no site da [Adobe Color][adobe-color]. Clique [a
 
 ## Fontes
 
-E para o esquema de fontes, foram adotadas a _PT Mono_ e a _Aref Ruqaa_, dispostas no [_Google Fonts_][fonts].
+E para o esquema de fontes, adotou-se a fonte _Vollkorn_, disposta no [_Google Fonts_][fonts].
 
-![Fonte Aref Ruqaa][font-image-01]
-![Fonte PT Mono][font-image-02]
+![Vollkorn][font-image-01]
 
 [fonts]: https://fonts.google.com/
 [colors]: https://color.adobe.com/pt/Le-Scone-color-theme-14589158
@@ -51,5 +50,4 @@ E para o esquema de fontes, foram adotadas a _PT Mono_ e a _Aref Ruqaa_, dispost
 [footer]: https://raw.githubusercontent.com/werlesson/wildbeast/master/img/wiki/footer.jpg
 [sidenav]: https://raw.githubusercontent.com/werlesson/wildbeast/master/img/wiki/sidenav.jpg
 [colors-image]: https://raw.githubusercontent.com/werlesson/le-scone/master/img/wiki/colors.png
-[font-image-01]: https://raw.githubusercontent.com/werlesson/le-scone/master/img/wiki/font-01.png
-[font-image-02]: https://raw.githubusercontent.com/werlesson/le-scone/master/img/wiki/font-02.png
+[font-image-01]: https://raw.githubusercontent.com/werlesson/wildbeast/master/img/wiki/font-1.jpg
