@@ -7,4 +7,4 @@
 
 #### Fundamentos
 
-- [Fundamentos]
+- [Fundamentos](/werlesson/wildbeast/wiki/Fundamentos)
